@@ -2,7 +2,7 @@ import gc
 from http.client import HTTPConnection as HC
 import json,os
 from urllib.parse import urlsplit as US
-x=US(os.environ.get("MAKEFUN_ENV_URL","http://127.0.0.1:8080"));r=HC(x.hostname,x.port or 80)
+x=US(os.environ["MAKEFUN_ENV_URL"]);r=HC(x.hostname,x.port or 80)
 def y(b,c):
  a=json.dumps(c).encode()
  for d in(0,1):
